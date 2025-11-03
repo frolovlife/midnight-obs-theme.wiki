@@ -9,15 +9,13 @@ To begin installing Midnight theme, first download & extract `.zip` archive with
 
 ### Windows
 
-- Extract the archive and run `Install_Windows.cmd` file.
+1. Extract the archive and run `Install_Windows.cmd` file.
+2. Restart OBS Studio, then open OBS Studio settings and set the Midnight theme.
 
 ### macOS + Linux
 
-- Extract the archive and run `Install_UNIX.sh` file.
-
-### All Platforms
-
-- Completing steps above, restart OBS Studio, then open OBS Studio settings and set the Midnight theme.
+1. Extract the archive and run `Install_UNIX.sh` file.
+2. Restart OBS Studio, then open OBS Studio settings and set the Midnight theme.
 
 ## 💾 Manual Installation
 
