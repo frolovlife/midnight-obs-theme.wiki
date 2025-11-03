@@ -16,3 +16,25 @@ You can star the repository so you don't lose this theme and update it regularly
 - Five styles of accent colors: blue, orange, pink, purple and red.
 - Large, rounded, controls for easy interaction.
 - Spacious widgets, for ease of use and visibility.
+
+## 🖼️ Screenshots
+
+#### Main window:
+
+<img src="https://raw.githubusercontent.com/frolovlife/midnight-obs-theme/refs/heads/main/screenshots/fullscreen.png" width="100%">
+
+#### Settings window:
+
+<img src="https://raw.githubusercontent.com/frolovlife/midnight-obs-theme/refs/heads/main/screenshots/settings.png" width="100%">
+
+#### List of Sources:
+
+<img src="https://raw.githubusercontent.com/frolovlife/midnight-obs-theme/refs/heads/main/screenshots/sources.png" width="100%">
+
+#### Mixer:
+
+<img src="https://raw.githubusercontent.com/frolovlife/midnight-obs-theme/refs/heads/main/screenshots/mixer.png" width="100%">
+
+#### Colors:
+
+<img src="https://raw.githubusercontent.com/frolovlife/midnight-obs-theme/refs/heads/main/screenshots/colors.png" width="100%">
