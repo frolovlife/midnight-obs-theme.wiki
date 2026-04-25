@@ -23,7 +23,7 @@
 ## 💫 Автоматическая установка
 
 > [!IMPORTANT]
-> Для портативной OBS Studio подходит только ручная установка. Подробности смотрите в разделе **[Ручная установка](#-ручная-установка)**.
+> Для портативной OBS Studio подходит только ручная установка.<br>Подробности смотрите в разделе **[Ручная установка](#-ручная-установка)**.
 
 ### Windows
 
@@ -40,10 +40,10 @@
 1. Распакуйте архив.
 2. В отдельном окне откройте папку с темами OBS Studio, соответствующую вашей ОС:
     - **Windows**: `%AppData%\obs-studio\themes\`\
-      *(You can do this by using* `Win` *+* `R`*)*
+      *(Для открытия в проводнике нажмите* `Win` *+* `R`*)*
 
     - **macOS**: `~/Library/Application Support/obs-studio/themes/`\
-      *(You can do this in Finder with* `Cmd` *+* `Shift` *+* `G`*)*
+      *(Для открытия в Файндере нажмите* `Cmd` *+* `Shift` *+* `G`*)*
 
     - **Linux**: `$HOME/.config/obs-studio/themes/`
 
@@ -67,10 +67,10 @@
 1. Закройте OBS Studio.
 2. Откройте папку с темами OBS Studio, соответствующую вашей ОС:
     - **Windows**: `%AppData%\obs-studio\themes\`\
-      *(You can do this by using* `Win` *+* `R`*)*
+      *(Для открытия в проводнике нажмите* `Win` *+* `R`*)*
 
     - **macOS**: `~/Library/Application Support/obs-studio/themes/`\
-      *(You can do this in Finder with* `Cmd` *+* `Shift` *+* `G`*)*
+      *(Для открытия в Файндере нажмите* `Cmd` *+* `Shift` *+* `G`*)*
 
     - **Linux**: `$HOME/.config/obs-studio/themes/`
 
