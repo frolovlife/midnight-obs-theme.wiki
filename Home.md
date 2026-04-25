@@ -1,43 +1,44 @@
-# Midnight theme for OBS Studio
+# Тема Midnight для OBS Studio
 
-**Midnight** is a minimalistic dark theme with a focus on being clean and unified in how it looks. The theme features medium contrast, and its rounded visual elements are complemented by new outlined icons, providing good visual orientation and reducing eye strain. Based on the original Yami Theme by @Warchamp7.
+**Midnight** — это минималистичная темная тема, в оформлении которой особое внимание уделяется чистоте и единообразию. Тема отличается низким контрастом, а её округлые визуальные элементы дополнены новыми контурными иконками, обеспечивающими удобную ориентацию и снижающими нагрузку на глаза. Основана на оригинальной теме Yami от @Warchamp7.
 
 > [!IMPORTANT]
-> Requires OBS version 30.2+ for compatibility.
+> Для совместимости требуется OBS Studio версии 32.1 и выше.
 
-You can star the repository so you don't lose this theme and update it regularly.
+Вы можете отметить репозиторий звёздочкой, чтобы не потерять эту тему и регулярно её обновлять.
 
 ## 💡 Features
 
-- Unique designed icons.
-- Сolor scheme does not strain the eyes.
-- Five styles of accent colors: blue, orange, pink, purple and red.
-- Large, rounded, controls for easy interaction.
-- Spacious widgets, for ease of use and visibility.
+- Уникальные иконки ручной работы.
+- Нейтральный тёмно-серый дизайн без цветовых оттенков для лучшего восприятия сцен.
+- Низкоконтрастная схема не напрягает глаза.
+- Слегка увеличенные расстояния между некоторыми элементами для удобства взаимодействия и наглядности.
+- Округлые элементы управления для эстетичности.
+- Пять цветовых акцентов: синий, оранжевый, розовый, фиолетовый и красный.
 
-## 📥 Downloading
+## 📥 Скачивание
 
-To begin installing Midnight theme, first download `.zip` archive with theme pack from **[Latest release](https://github.com/frolovlife/midnight-obs-theme/releases/latest)**.
+Чтобы начать установку темы Midnight, сначала скачайте архив `.zip` с темой из раздела **[Latest release](https://github.com/frolovlife/midnight-obs-theme/releases/latest)**.
 
-## 💫 Automatic Installation
+## 💫 Автоматическая установка
 
 > [!IMPORTANT]
-> For portable OBS Studio, only manual installation is available. For details, see the **[Manual Installation](#-manual-installation)** section.
+> Для портативной OBS Studio подходит только ручная установка. Подробности смотрите в разделе **[Ручная установка](#-ручная-установка)**.
 
 ### Windows
 
-1. Extract the archive and run `Install_Windows.cmd` file.
-2. Restart OBS Studio, then open OBS Studio settings and set the Midnight theme.
+1. Распакуйте архив и запустите файл `Install_Windows.cmd`.
+2. Перезапустите OBS Studio, а затем откройте настройки и выберите тему Midnight.
 
 ### macOS & Linux
 
-1. Extract the archive and run `Install_UNIX.sh` file.
-2. Restart OBS Studio, then open OBS Studio settings and set the Midnight theme.
+1. Распакуйте архив и запустите файл `Install_UNIX.sh`.
+2. Перезапустите OBS Studio, а затем откройте настройки и выберите тему Midnight.
 
-## 💾 Manual Installation
+## 💾 Ручная установка
 
-1. Extract the archive.
-2. In a separate window, open the OBS Studio theme directory for you operating system:
+1. Распакуйте архив.
+2. В отдельном окне откройте папку с темами OBS Studio, соответствующую вашей ОС:
     - **Windows**: `%AppData%\obs-studio\themes\`\
       *(You can do this by using* `Win` *+* `R`*)*
 
@@ -46,25 +47,25 @@ To begin installing Midnight theme, first download `.zip` archive with theme pac
 
     - **Linux**: `$HOME/.config/obs-studio/themes/`
 
-    - **Portable OBS Studio**: `_OBS_PORTABLE_DIRECTORY_\data\obs-studio\themes\`
+    - **Портативная OBS Studio**: `_OBS_PORTABLE_DIRECTORY_\data\obs-studio\themes\`
 
-3. Copy `.obt` and `.ovt` files and `HollowDark` directory from extracted archive into the `themes` directory from step 2.
+3. Скопируйте файлы с расширениями `.obt` и `.ovt` и папку `Midnight` из распакованного архива в папку `themes` из шага 2.
 
-    List of files and folders to be copied:
-    - `HollowDark\` — directory
-    - `Midnight.obt` — file
-    - `Midnight_Blue.ovt` — file
-    - `Midnight_Orange.ovt` — file
-    - `Midnight_Pink.ovt` — file
-    - `Midnight_Purple.ovt` — file
-    - `Midnight_Red.ovt` — file
+    Список файлов и папок для копирования:
+    - `Midnight\` — папка
+    - `Midnight.obt` — файл
+    - `Midnight_Blue.ovt` — файл
+    - `Midnight_Orange.ovt` — файл
+    - `Midnight_Pink.ovt` — файл
+    - `Midnight_Purple.ovt` — файл
+    - `Midnight_Red.ovt` — файл
 
-4. Restart OBS Studio, then open OBS Studio settings and set the Midnight theme.
+4. Перезапустите OBS Studio, а затем откройте настройки и выберите тему Midnight.
 
-## 🗑 Uninstallation
+## 🗑 Удаление
 
-1. Close OBS Studio.
-2. Open the OBS Studio theme directory for you operating system:
+1. Закройте OBS Studio.
+2. Откройте папку с темами OBS Studio, соответствующую вашей ОС:
     - **Windows**: `%AppData%\obs-studio\themes\`\
       *(You can do this by using* `Win` *+* `R`*)*
 
@@ -73,39 +74,39 @@ To begin installing Midnight theme, first download `.zip` archive with theme pac
 
     - **Linux**: `$HOME/.config/obs-studio/themes/`
 
-    - **Portable OBS Studio**: `_OBS_PORTABLE_DIRECTORY_\data\obs-studio\themes\`
+    - **Портативная OBS Studio**: `_OBS_PORTABLE_DIRECTORY_\data\obs-studio\themes\`
 
-3. Remove this directory and files from `themes` directory:
-    - `HollowDark\` — directory
-    - `Midnight.obt` — file
-    - `Midnight_Blue.ovt` — file
-    - `Midnight_Orange.ovt` — file
-    - `Midnight_Pink.ovt` — file
-    - `Midnight_Purple.ovt` — file
-    - `Midnight_Red.ovt` — file
-    - `Install_Windows.cmd` — file *(if it's present)*
-    - `Install_UNIX.sh` — file *(if it's present)*
+3. Удалите эти файлы и папку из папки `themes`:
+    - `Midnight\` — папка
+    - `Midnight.obt` — файл
+    - `Midnight_Blue.ovt` — файл
+    - `Midnight_Orange.ovt` — файл
+    - `Midnight_Pink.ovt` — файл
+    - `Midnight_Purple.ovt` — файл
+    - `Midnight_Red.ovt` — файл
+    - `Install_Windows.cmd` — файл *(если он есть)*
+    - `Install_UNIX.sh` — файл *(если он есть)*
 
-4. Start OBS Studio, then open OBS Studio settings and set an another theme.
+4. Запустите OBS Studio, а затем откройте настройки и выберите другую тему.
   
-## 🖼️ Screenshots
+## 🖼️ Скриншоты
 
-#### Main window
+#### Главное окно
 
 <img width="100%" src="https://raw.githubusercontent.com/frolovlife/frolovlife/refs/heads/main/assets/midnight-obs-theme/screenshots/fullscreen.png">
 
-#### Settings window
+#### Настройки
 
 <img width="100%" src="https://raw.githubusercontent.com/frolovlife/frolovlife/refs/heads/main/assets/midnight-obs-theme/screenshots/settings.png">
 
-#### Sources
+#### Источники
 
 <img width="100%" src="https://raw.githubusercontent.com/frolovlife/frolovlife/refs/heads/main/assets/midnight-obs-theme/screenshots/sources.png">
 
-#### Mixer
+#### Микшер
 
 <img width="100%" src="https://raw.githubusercontent.com/frolovlife/frolovlife/refs/heads/main/assets/midnight-obs-theme/screenshots/mixer.png">
 
-#### Colors
+#### Цвета
 
 <img width="100%" src="https://raw.githubusercontent.com/frolovlife/frolovlife/refs/heads/main/assets/midnight-obs-theme/screenshots/colors.png">
